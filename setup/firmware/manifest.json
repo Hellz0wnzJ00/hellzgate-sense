@@ -1,0 +1,62 @@
+{
+  "version": "0.1.4-sense-beta1",
+  "target": "esp32c5",
+  "flash_size": "8MB",
+  "idf_version": "5.5.3",
+  "transport_protocol": "0x8202",
+  "baseline_commit": "e78cebdc6b5c85a616e08c930ad264bce3a313c8",
+  "sdk_source_commit": "3edc7bdb4262e01b868c3d589fea59cfd0e8f555",
+  "sdk_archive_sha256": "9b4084528b22f4427d0b21033a7f33c74cd127064fa37d06014e2cc99209c65b",
+  "credentials_embedded": false,
+  "roles": {
+    "master": {
+      "version": "0.1.4-sense-beta1",
+      "images": [
+        {
+          "offset": "0x2000",
+          "file": "master/bootloader.bin",
+          "bytes": 22128,
+          "sha256": "3f33f22ee192127db9205a0bb138a3953f0ccb3cc9fed83a7e97e43ff977ec06"
+        },
+        {
+          "offset": "0x10000",
+          "file": "master/hellzgate.bin",
+          "bytes": 984768,
+          "sha256": "75e77377f4a0c384c9d7b383fe274a9a049ead5c364c5452990a7f3df26d1711"
+        },
+        {
+          "offset": "0x8000",
+          "file": "master/partition-table.bin",
+          "bytes": 3072,
+          "sha256": "1cbe00505ba66b5570d12f22f44dea3a3f32c5d32d4c1847e8d75c87819db3ae"
+        }
+      ]
+    },
+    "node": {
+      "version": "0.1.4-sense-beta1",
+      "images": [
+        {
+          "offset": "0x2000",
+          "file": "node/bootloader.bin",
+          "bytes": 22128,
+          "sha256": "89b9008e0b9438b8f609829faa0ecf31d55a93450a46b58d5984ce765dcdd953"
+        },
+        {
+          "offset": "0x10000",
+          "file": "node/hellzgate.bin",
+          "bytes": 1344880,
+          "sha256": "a7f3d2146b49fc3767aa9a3dabe2d3ee7b5876dcbc86ac53837268aad1ed31e2"
+        },
+        {
+          "offset": "0x8000",
+          "file": "node/partition-table.bin",
+          "bytes": 3072,
+          "sha256": "1cbe00505ba66b5570d12f22f44dea3a3f32c5d32d4c1847e8d75c87819db3ae"
+        }
+      ]
+    }
+  },
+  "max_sensor_nodes_configured_not_validated": 20,
+  "sense_ap_clients_including_viewers": 10,
+  "status": "experimental_beta_two_sensor_smoke_test_passed"
+}

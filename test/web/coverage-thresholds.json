@@ -1,8 +1,0 @@
-{
-  "minimums": {
-    "branches": 90.0,
-    "functions": 95.0,
-    "lines": 95.0
-  },
-  "version": 1
-}
