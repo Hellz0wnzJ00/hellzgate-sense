@@ -6,6 +6,10 @@ A bonus mode for our wireless survey array: switch between Wi-Fi/BLE Survey and 
 
 Sense is built on [ESPectre](https://github.com/francescopace/espectre). Credit to that project for its sensing engine and open-source work. Our integration adds the HellzGate master/node workflow, ESP-NOW reporting, mode controls and per-node dashboard. We are not claiming to have invented Wi-Fi sensing.
 
+![Illustration of one HellzGate Sense master and two USB-powered nodes reporting activity to a local dashboard](docs/images/hellzgate-sense-layout.jpg)
+
+*Illustrative layout. Each node needs USB power and an antenna. Activity identifies the reporting node, not an exact room or person; coverage varies by placement.*
+
 ## The drop-node idea
 
 Carry your array, place stationary nodes where they are useful, give each its own USB power, and bring them back when finished. Nodes must remain within a usable wireless link to the master. They do not work as independent recorders away from it. A HellzGate PCB is **not required** for this USB beta; compatible XIAO C5 modules are enough.
