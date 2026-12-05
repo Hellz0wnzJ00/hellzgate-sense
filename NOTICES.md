@@ -1,5 +1,7 @@
 # Source and license notices
 
+Current project operator and publisher: **HellzGate LLC**. Business and licensing inquiries: https://hellzgate.com/contact.html. Original copyright and upstream notices below remain applicable.
+
 The combined covered HellzGate ESP-NOW + Sense edition is GPL-3.0-only. Earlier standalone releases keep their original terms.
 
 - Public HellzGate ESP-NOW baseline: https://github.com/Hellz0wnzJ00/hellzgate-espnow-cluster at `e78cebdc6b5c85a616e08c930ad264bce3a313c8`. Its MIT notice is preserved in `source/licenses/HellzGate-MIT.txt`.
