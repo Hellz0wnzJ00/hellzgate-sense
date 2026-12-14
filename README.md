@@ -1,6 +1,6 @@
 # HellzGate Sense — ESP-NOW + Wi-Fi motion sensing
 
-HellzGate is operated and published by **HellzGate LLC**, a Massachusetts limited liability company. Project and product names remain HellzGate and HellzGate C5. Business and licensing inquiries: https://hellzgate.com/contact.html.
+HellzGate is operated and published by **HellzGate LLC**. Project and product names remain HellzGate and HellzGate C5. Business and licensing inquiries: https://hellzgate.com/contact.html.
 
 **Experimental beta · 0.1.4-sense-beta1 · XIAO ESP32-C5 / 8 MB**
 
